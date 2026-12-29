@@ -10,10 +10,9 @@ I design hiring and talent management products, and I build the design systems b
 
 | Project | What I did |
 | :-- | :-- |
-| [**Studiociko**](https://studiociko-web.vercel.app/) | Catalog site for my own hampers shop. Static Next.js, with product data pulled from our Shopee store. |
-| [**Rakamin Design System**](https://dityohendyawan.framer.website/projects/design-system-foundation) | Design tokens with light, dark and client themes, exported as JSON for developers. |
-| [**Manage Candidate revamp**](https://dityohendyawan.framer.website/projects/revamp-manage-candidate) | Simpler filters and clearer tables for recruiters who handle large candidate lists. |
-| [**Paragon role-based access**](https://dityohendyawan.framer.website/projects/paragon-tm-rbac) | Permissions and approval flows that follow the real reporting structure. |
+| [**AI Workflow**](https://dityohendyawan.framer.website/projects/ai-design-workflow) | My own design process rebuilt around one working prototype, so the proposal, the PRD and the code all come from the same place. |
+| [**Rakamin Revamp Manage Candidates**](https://dityohendyawan.framer.website/projects/revamp-manage-candidate) | Simpler filters and clearer tables for recruiters who handle large candidate lists. |
+| [**Rakamin Design System Foundations**](https://dityohendyawan.framer.website/projects/design-system-foundation) | Design tokens with light, dark and client themes, exported as JSON for developers. |
 
 ## What I'm working on
 
